@@ -1,0 +1,13 @@
+
+pandas
+numpy
+xarray
+netCDF4
+scipy
+matplotlib
+scikit-learn
+flask
+joblib
+plotly
+folium
+

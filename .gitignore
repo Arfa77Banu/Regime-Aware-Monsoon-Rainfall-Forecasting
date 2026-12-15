@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+dataset/raw/
+dataset/processed/
+*.nc
+*.pkl
+*.joblib
+*.log
